@@ -1,0 +1,11 @@
+/* TEAM */
+Developer: SP Siam Ahmed
+Site: https://spsiamahmed.github.io/main/
+
+/* THANKS */
+Thanks to all HSC students of Bangladesh.
+
+/* SITE */
+Last update: 2026-12-02
+Language: English
+Doctype: HTML5
